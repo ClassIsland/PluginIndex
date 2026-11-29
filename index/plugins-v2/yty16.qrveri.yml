@@ -1,0 +1,15 @@
+id: yty16.qrveri
+name: 码上验证
+description: 使用本机生成或录入的二维码作为 ClassIsland 身份凭证，支持摄像头扫码验证身份，可设置默认摄像头。二维码完全在本机生成与处理，不联网、不上传。
+entranceAssembly: "QrVeri.dll"
+url: https://github.com/yty16/QrVeri
+version: 1.0.0.0
+apiVersion: 2.0.0.0
+author: yty16
+icon: icon.png
+readme: README.md
+repoOwner: yty16
+repoName: QrVeri
+assetsRoot: main
+artifactName: QrVeri.cipx
+supportedOSPlatforms: [Windows]
