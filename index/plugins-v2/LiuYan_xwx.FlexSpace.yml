@@ -1,0 +1,11 @@
+id: LiuYan_xwx.FlexSpace
+name: FlexSpace
+description: 一个在主界面自动填充剩余空间的弹性空白插件
+entranceAssembly: "FlexSpace.dll"
+url: https://github.com/LiuYan-xwx/FlexSpace
+version: 1.0.1
+apiVersion: 2.0.0.0
+author: 流焰xwx
+repoOwner: LiuYan-xwx
+repoName: FlexSpace
+assetsRoot: master/FlexSpace
