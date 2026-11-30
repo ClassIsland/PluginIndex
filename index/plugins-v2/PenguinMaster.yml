@@ -4,7 +4,7 @@ description: 一款支持最新版本的下课倒计时插件，拥有自动关�
 entranceAssembly: "PenguinMaster.dll"
 url: https://github.com/xiaomiaoyouxi/PenguinMasterPlugin
 version: 1.0.0.0
-apiVersion: 2.1.0.0
+apiVersion: 2.0.0.0
 author: xiaomiaoyouxi
 readme: README.md
 icon: icon.png
