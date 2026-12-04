@@ -1,0 +1,16 @@
+# ClassIsland 插件市场索引清单（上传到插件源仓库 index/plugins-v2/arkclassisland.yml）
+# 占位 dnyyfb 需替换为实际 GitHub 账号/组织名后再提交
+id: arkclassisland
+name: ArkClassIsland
+description: 接入幻菌科技方舟智慧服务，网页端点对点下发强调通知、文字组件、临时换课、手动屏幕截图、查看电脑配置与实时性能、远程修改 ClassIsland 设置、远程重启/关机/重启应用；支持多用户按设备归属管理。需配合方舟智慧服务服务端使用。
+entranceAssembly: "ArkClassIsland.dll"
+url: https://github.com/dnyyfb/ArkClassIsland
+repoOwner: dnyyfb
+repoName: ArkClassIsland
+assetsRoot: main/
+artifactName: ArkClassIsland.cipx
+version: 2.5.3.0
+apiVersion: 2.0.0.0
+author: 幻菌科技技术部
+supportedOSPlatforms:
+  - Windows
