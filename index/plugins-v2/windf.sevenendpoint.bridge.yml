@@ -1,0 +1,16 @@
+id: windf.sevenendpoint.bridge
+name: SevenEndpoint 联动
+description: 需要本机运行 SevenEndpoint 控制台并开启 Bridge（默认 127.0.0.1:29527）。提供安全状态桌面组件（防护状态/引擎/拦截/实时扫描/端口/状态地址）与可自选类别的防护通知（扫描进度/结果/威胁/Bridge 离线），支持在控制台插件页发送测试通知验证联动。
+entranceAssembly: SevenEndpoint.ClassIsland.dll
+url: https://github.com/WinDF-NES/SevenEndpointConsole
+version: 1.0.4.0
+apiVersion: 2.0.0.0
+author: WinDF-NES
+readme: README.md
+icon: icon.png
+repoOwner: WinDF-NES
+repoName: SevenEndpointConsole
+assetsRoot: main/plugins/com.windf.bridge-link/classisland/src
+artifactName: sevenendpoint-classisland.cipx
+supportedOSPlatforms:
+  - Windows
