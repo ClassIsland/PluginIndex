@@ -5,7 +5,7 @@ entranceAssembly: SevenEndpoint.ClassIsland.dll
 url: https://github.com/WinDF-NES/SevenEndpointConsole
 version: 1.0.4.0
 apiVersion: 2.0.0.0
-author: WinDF-NES
+author: NewEraStudio
 readme: README.md
 icon: icon.png
 repoOwner: WinDF-NES
