@@ -10,8 +10,8 @@ readme: README.md
 icon: icon.png
 repoOwner: MCQMH
 repoName: ClassIsland.TotpAuthPlugin
-assetsRoot: main/ClassIsland.TotpAuthPlugin
-artifactName: ClassIsland.TotpAuthPlugin.cipx
+assetsRoot: main
+artifactName: classisland.authorize.totp.cipx
 supportedOSPlatforms:
   - Windows
   - Linux
