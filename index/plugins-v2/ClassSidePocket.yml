@@ -1,0 +1,13 @@
+id: ClassSidePocket
+name: ClassSidePocket
+version: 0.10.9.0
+apiVersion: 2.1.0.0
+author: Max70941
+description: 可拖动、可收边的桌面侧边卡片口袋——时钟/课表/通知/AI/面板/快捷方式六卡合一，支持通知循环提醒调度、跟随主界面显隐、置底与层级调度、上课自动收边
+entranceAssembly: ClassSidePocket.dll
+icon: icon.png
+url: https://github.com/Max70941/ClassSidePocket
+repoName: ClassSidePocket
+assetsRoot: main
+supportedOSPlatforms: [Windows]
+repoOwner: Max70941
