@@ -1,0 +1,16 @@
+id: classisland.liquid-glass
+name: 液态玻璃 (Liquid Glass)
+description: 仿 iOS 液态玻璃效果，实时折射岛下的元素，下拉灵动岛会有 Q 弹效果。
+entranceAssembly: "ClassIsland.LiquidGlassPlugin.dll"
+url: https://github.com/iLyktop/ClassIsland-LiquidGlass
+repoOwner: iLyktop
+repoName: ClassIsland-LiquidGlass
+assetsRoot: main
+artifactName: ClassIsland.LiquidGlassPlugin.cipx
+version: 2.3.3.0
+apiVersion: 2.0.0.0
+author: iLyktop
+icon: icon.png
+readme: README.md
+supportedOSPlatforms:
+  - Windows
