@@ -1,0 +1,15 @@
+id: penguinmaster.superplugin
+name: 企鹅大师Classland超级插件
+description: 一款支持最新版本的下课倒计时插件，拥有自动关闭应用、自动熄屏的功能。这个息屏的功能不像其他插件把屏幕变黑一样，而是真正的让希沃白板熄屏。
+entranceAssembly: "PenguinMaster.dll"
+url: https://github.com/xiaomiaoyouxi/PenguinMasterPlugin
+version: 1.1.4
+apiVersion: 2.0.0.0
+author: xiaomiaoyouxi
+readme: README.md
+icon: icon.png
+repoOwner: xiaomiaoyouxi
+repoName: PenguinMasterPlugin
+assetsRoot: main
+supportedOSPlatforms:
+  - Windows
