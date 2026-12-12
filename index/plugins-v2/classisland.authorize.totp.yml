@@ -3,7 +3,7 @@ name: 2FA 验证器
 description: 为 ClassIsland 增加基于 TOTP（动态验证码）的认证方式，可用手机验证器应用完成身份验证。
 entranceAssembly: "ClassIsland.TotpAuthPlugin.dll"
 url: https://github.com/MC764-Account/ClassIsland.TotpAuthPlugin
-version: 2.3.1.2
+version: 2.1.3.2
 apiVersion: 2.1.0.1
 author: MCQMH
 readme: README.md
