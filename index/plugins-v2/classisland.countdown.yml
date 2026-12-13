@@ -1,0 +1,16 @@
+id: classisland.countdown
+name: 考试倒计时
+description: 单行轮播显示考试倒计时；考试结束后自动隐藏，可设置下一场考试。
+entranceAssembly: Countdown.dll
+url: https://github.com/ChatH100/Countdown
+version: 1.2.0.0
+apiVersion: 2.0.0.0
+author: ChatH100
+readme: README.md
+icon: icon.png
+repoOwner: ChatH100
+repoName: Countdown
+assetsRoot: main
+artifactName: Countdown.cipx
+supportedOSPlatforms:
+  - Windows
