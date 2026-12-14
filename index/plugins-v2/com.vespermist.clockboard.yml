@@ -1,0 +1,16 @@
+id: com.vespermist.clockboard
+name: 大屏看板
+description: 给 ClassIsland 用的全屏时钟看板。时间、日期与农历、天气、当前课程和到秒的下课倒计时一眼看全；天气预警与地震预警会整屏接管、自动收起；课程触发自动开合，教室灯光下可上下调节版面，托盘一键进入时钟模式。
+entranceAssembly: ClockBoard.dll
+url: https://github.com/Rain-Mist-Forest/ClassIsland-ClockBoard
+version: 2.9.0.0
+apiVersion: 2.0.0.0
+author: Vesper-Mist
+readme: README.md
+icon: icon.png
+repoOwner: Rain-Mist-Forest
+repoName: ClassIsland-ClockBoard
+assetsRoot: main
+artifactName: ClockBoard.cipx
+supportedOSPlatforms:
+  - Windows
