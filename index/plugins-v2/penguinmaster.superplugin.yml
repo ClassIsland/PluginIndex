@@ -1,9 +1,9 @@
 id: penguinmaster.superplugin
 name: 企鹅大师Classland超级插件
-description: 一款支持最新版本的下课倒计时插件，拥有自动关闭应用、自动熄屏的功能。这个息屏的功能不像其他插件把屏幕变黑一样，而是真正的让希沃白板熄屏。
+description: 面向教室（希沃白板）的 ClassIsland 多功能插件：下课/上课倒计时组件（按课表自动计算）；高级计时自动关闭应用、真正息屏（硬件级，非软件黑屏）；高度自定义高级提醒（文本/字体/颜色/动画特效/屏幕位置）；监测触发器（距离下课或上课还剩N秒）；立即关闭应用/息屏；插件设置页（默认值、更新公告、使用教程、联系作者）。适配 ClassIsland 2.0 及以上。
 entranceAssembly: "PenguinMaster.dll"
 url: https://github.com/xiaomiaoyouxi/PenguinMasterPlugin
-version: 1.1.9
+version: 1.2.1
 apiVersion: 2.0.0.0
 author: xiaomiaoyouxi
 readme: README.md
