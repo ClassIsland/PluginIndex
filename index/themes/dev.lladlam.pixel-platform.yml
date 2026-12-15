@@ -1,0 +1,11 @@
+id: dev.lladlam.pixel-platform
+name: 像素站牌
+description: 列车站牌风格，等宽数字、像素刻线和琥珀色课间提醒。
+url: https://github.com/Otohachi/ClassIsland-Classroom-Themes
+author: lladlam
+version: 1.0.0.0
+repoOwner: Otohachi
+repoName: ClassIsland-Classroom-Themes
+assetsRoot: main
+artifactName: Pixel-Platform-1.0.0.0.zip
+banner: Pixel-Platform.banner.png
