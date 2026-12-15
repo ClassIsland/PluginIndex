@@ -1,0 +1,11 @@
+id: dev.lladlam.paper-timetable
+name: 纸页课表
+description: 暖色纸页、淡蓝横线与标记当前课程的红色页签。
+url: https://github.com/Otohachi/ClassIsland-Classroom-Themes
+author: lladlam
+version: 1.0.0.0
+repoOwner: Otohachi
+repoName: ClassIsland-Classroom-Themes
+assetsRoot: main
+artifactName: Paper-Timetable-1.0.0.0.zip
+banner: Paper-Timetable.banner.png
