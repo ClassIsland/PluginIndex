@@ -1,0 +1,16 @@
+id: wgr.directed-broadcast
+name: 定向广播
+description: 只接收提醒的 ClassIsland 插件。由独立的管理员端（Windows EXE / Android APK）按范围向选定电脑推送提醒并显示在顶部横幅，可自定义提醒内容、显示时长与重复次数；支持跨网 MQTT 加密中继与局域网直连。
+entranceAssembly: "DirectedBroadcast.dll"
+url: https://github.com/Ethaniel-CN/ClassIsland-DirectedBroadcast
+version: 1.1.0.0
+apiVersion: 2.0.0.0
+author: WGR
+readme: README.md
+icon: icon.png
+repoOwner: Ethaniel-CN
+repoName: ClassIsland-DirectedBroadcast
+assetsRoot: main
+artifactName: DirectedBroadcast.cipx
+supportedOSPlatforms:
+  - Windows
