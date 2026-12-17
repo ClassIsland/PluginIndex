@@ -1,0 +1,15 @@
+id: classisland.liquidglass
+name: 液态玻璃
+description: 完美复刻 Apple 液态玻璃：桌面原样透过玻璃、边缘折射色散，主界面长度变化弹簧回弹，有折射、有弹簧；文字随背景自动反色，五档预设可自定义。
+entranceAssembly: "ClassIsland.LiquidGlass.dll"
+url: https://github.com/ExploreMaths/ClassIsland.LiquidGlass
+apiVersion: 2.0.0.0
+readme: https://raw.githubusercontent.com/ExploreMaths/ClassIsland.LiquidGlass/main/README.md
+icon: icon.png
+version: 2.1.63.2
+author: Explore Maths
+repoOwner: ExploreMaths
+repoName: ClassIsland.LiquidGlass
+assetsRoot: main/src
+supportedOSPlatforms:
+  - Windows
