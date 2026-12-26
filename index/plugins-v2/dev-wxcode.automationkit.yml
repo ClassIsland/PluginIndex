@@ -1,0 +1,16 @@
+id: dev-wxcode.automationkit
+name: AutomatonIsland
+description: 为 ClassIsland 内置自动化补充触发器、规则与行动：进程/网址/USB/电源触发器，时段、日期、进程、电源、Wi-Fi 规则，HTTP、日志、标志、锁屏行动，以及三个主界面组件。
+entranceAssembly: "ClassIsland.AutomationKit.dll"
+url: https://github.com/Dev-WXcode/AutomatonIsland
+repoOwner: Dev-WXcode
+repoName: AutomatonIsland
+assetsRoot: main
+artifactName: ClassIsland.AutomationKit.cipx
+readme: README.md
+icon: icon.png
+version: 0.3.0.0
+apiVersion: 2.1.0.1
+author: Dev-WXcode
+supportedOSPlatforms:
+  - Windows
