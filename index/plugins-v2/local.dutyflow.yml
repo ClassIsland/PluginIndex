@@ -1,0 +1,14 @@
+id: local.dutyflow
+name: 值日轮班
+description: 粘贴姓名即可按天轮换，随时指定下一位值日生。支持休息日顺延、周末补课和多时段提醒。
+author: UL2437
+url: https://github.com/UL2437/DutyFlow
+icon: icon.png
+entranceAssembly: DutyFlow.dll
+apiVersion: 2.1.0.1
+version: 1.2.0.0
+readme: README.md
+repoOwner: UL2437
+repoName: DutyFlow
+assetsRoot: main/DutyFlow
+artifactName: DutyFlow.cipx
