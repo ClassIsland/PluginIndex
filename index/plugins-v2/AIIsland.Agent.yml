@@ -1,0 +1,16 @@
+id: AIIsland.Agent
+name: AIIsland Agent
+version: 1.23.0.0
+author: Xiaqh-ai
+description: 内置 OpenAI 兼容 API（支持上下文与图片输入）的 ClassIsland 智能助理：改课表、定时任务、定制提醒、改设置、长期记忆、CASL 自动化、人脸监控联动与文件/日志工具；基于 qbw101/AIIsland 的 CLL AI Advanced 增强分支。
+apiVersion: 2.0.0.0
+entranceAssembly: AIIsland.Agent.dll
+url: https://github.com/Xiaqh-ai/CLL_AI-advanced
+icon: icon.png
+readme: README.md
+supportedOSPlatforms:
+  - Windows
+repoOwner: Xiaqh-ai
+repoName: CLL_AI-advanced
+assetsRoot: main/plugins/aiisland-agent
+artifactName: AIIsland.Agent.cipx
