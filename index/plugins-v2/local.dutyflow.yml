@@ -6,7 +6,7 @@ url: https://github.com/UL2437/DutyFlow
 icon: icon.png
 entranceAssembly: DutyFlow.dll
 apiVersion: 2.1.0.1
-version: 1.5.0.0
+version: 1.6.0.0
 readme: README.md
 repoOwner: UL2437
 repoName: DutyFlow
