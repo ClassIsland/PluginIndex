@@ -1,0 +1,16 @@
+id: classtoolslab.suiteisland
+name: SuiteIsland
+description: 为 ClassIsland 提供与 ClassSuite 的联动功能。
+entranceAssembly: "SuiteIsland.dll"
+url: https://github.com/ClassToolsLab/SuiteIsland
+author: ClassToolsLab
+version: 1.0.0.0
+apiVersion: 2.1.0.1
+icon: icon.png
+readme: README.md
+supportedOSPlatforms:
+  - Windows
+repoOwner: ClassToolsLab
+repoName: SuiteIsland
+assetsRoot: main
+artifactName: SuiteIsland.cipx
