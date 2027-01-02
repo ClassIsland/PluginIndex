@@ -1,0 +1,16 @@
+id: classislandplus
+name: IslandKit
+description: 为 ClassIsland 提供侧边栏三态管理、组件库搜索与文件夹归类、插件市场增强和依赖选择窗口等增强功能。
+entranceAssembly: "ClassIslandPlus.dll"
+url: https://github.com/owoflying/IslandKit
+repoOwner: owoflying
+repoName: IslandKit
+assetsRoot: main/src/ClassIslandPlus
+artifactName: ClassIslandPlus.cipx
+readme: README.md
+icon: icon.png
+version: 1.0.0.0
+apiVersion: 2.1.0.0
+author: IslandKit contributors
+supportedOSPlatforms:
+  - Windows
